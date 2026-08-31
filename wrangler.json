@@ -1,0 +1,11 @@
+{
+  "name": "solana-402-mcp-merchant",
+  "main": "index.js",
+  "compatibility_date": "2026-01-01",
+  "kv_namespaces": [
+    {
+      "binding": "USED_TX",
+      "id": "YOUR_KV_NAMESPACE_ID"
+    }
+  ]
+}

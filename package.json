@@ -1,0 +1,22 @@
+{
+  "name": "solana-402-mcp-merchant",
+  "version": "1.0.0",
+  "description": "Solana USDC HTTP 402 Merchant Gate and MCP Server for AI Agents",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "solana",
+    "usdc",
+    "402-payment-required"
+  ],
+  "author": "",
+  "license": "MIT"
+}
